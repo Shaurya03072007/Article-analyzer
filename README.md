@@ -20,8 +20,7 @@ No cloud API is required after the first model download.
 2. Type:
 appwiz.cpl
 
-markdown
-Copy code
+
 3. Uninstall **every** entry named:
 - Python 3.x
 - Python Launcher
@@ -32,8 +31,6 @@ C:\Python*
 C:\Program Files\Python*
 C:\Program Files (x86)\Python*
 
-yaml
-Copy code
 5. **Restart your computer**
 
 ---
@@ -43,9 +40,6 @@ Copy code
 Download Python **3.10.9 (64-bit)**:
 
 https://www.python.org/ftp/python/3.10.9/python-3.10.9-amd64.exe
-
-markdown
-Copy code
 
 During installation:
 - ✅ Check **Add Python to PATH**
@@ -60,9 +54,6 @@ sql
 Copy code
 Should show:
 Python 3.10.9
-
-yaml
-Copy code
 
 ---
 
@@ -121,12 +112,3 @@ Screenshot of news	✅	Text is clean
 Clear phone photo of newspaper	✅	OCR can read it
 Blurry / dark photo	⚠️	OCR may fail
 Handwritten notes	❌	OCR cannot decode handwriting
-
-🧾 End of README
-If you want, I can now also generate:
-
-requirements.txt
-
-setup.bat (full auto installer)
-
-run.bat (double-click to launch)
